@@ -1,6 +1,6 @@
 # Flight Booking Microservices Platform (Saga Orchestration)
 
-[![Microservices CI/CD Pipeline](https://github.com/cyberactic/flight-booking-saga-microservices/actions/workflows/ci.yml/badge.svg)](https://github.com/<your-username>/saga-orchestration/actions/workflows/ci.yml)
+[![Microservices CI/CD Pipeline](https://github.com/rashidsrana/flight-booking-saga-microservices/actions/workflows/ci.yml/badge.svg)](https://github.com/<your-username>/saga-orchestration/actions/workflows/ci.yml)
 
 An event-driven flight reservation system built with **Java 25**, **Spring Boot 4.2.0**, **Spring Cloud** (Eureka, Config Server, API Gateway), **Apache Kafka 4.x (KRaft Mode)**, **MySQL 8**, **Redis** distributed caching, and **Prometheus + Grafana** observability—with automated **GitHub Actions CI/CD** and **Docker Compose** orchestration.
 
